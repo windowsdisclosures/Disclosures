@@ -1,0 +1,1 @@
+Notepad as we all know, is a simple text editor. Nothing grand. Not so great. Not even any text wrap. (annoying)
